@@ -4,9 +4,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "node init && nodemon server.js",
+    "dev": "nodemon server.js",
     "server": "nodemon server.js",
-    "start": "node init && node server.js"
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
